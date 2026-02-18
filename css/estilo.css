@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: rgb(73, 189, 123) ;
+}
+
+.navbar{
+    display: flex;
+    flex-flow: row wrap;
+    height: 100px;
+    background: rgb(73, 189, 123) ;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 5px solid #180f4a;
+    position: fixed;
+    width: 100%;
+}
+
+.logo{
+    flex: 20%;
+    /* border: 2px solid white; */
+    text-align: left;
+    margin-left: 10%;
+}
+
+.logo h1{
+    font-family: "Lobster", sans-serif;
+    color: #180f4a;
+    font-size: 34px;
+
+}
+
+.menu{
+    flex: 70%;
+    /* border: 2px solid blue; */
+    text-align: right;
+    padding: 20px;
+}
+
+.menu a{
+     color: #180f4a;
+     text-decoration: none;
+     font-size: 20px;
+     padding: 20px 16px;
+     
+
+}
+.menu a:hover{
+    color: #FF2978;
+    border-bottom: 4px solid  #180f4a;
+}
+
+#botao{
+    background:#180f4a ;
+    padding: 10px 25px;
+    color: white;
+    border-radius: 5px;
+    margin-right: 10%;
+    margin-left: 5%;
+
+}
+
+#botao:hover{
+    border: none;
+    background:#FF2978 ;
+}
+
+.header{
+    display: flex;
+    flex-flow: row wrap;
+    height: auto;
+    background: rgba(127, 255, 212, 0.616);
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.headline{
+    flex: 40%;
+    margin-left: 10%;
+    /* border: 2px solid black; */
+}
+.headline h2{
+    font-weight: 900;
+    font-size: 20px;
+    color:#180f4a ;
+    padding: 0px;
+    margin: 0;
+}
+
+.headline p{
+    color: gray; 
+    text-align: left;
+}
+
+.img-headline{
+    margin-right: 10%;
+    flex: 40%;
+    /* border: 2px solid rgb(128, 7, 7); */
+    text-align: center;
+}
+
+.contact-btn{
+    display: inline-block;
+    background: #FF2978;
+    padding: 20px;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.contact-btn:hover{
+    background: #180f4a;
+}
+
+section{
+    display: inline-block;
+    margin-top: 80px;
+    /* border: 2px solid black; */
+    margin-left: 5%;
+    margin-right: 5%;
+    /* height: 400px; */
+    /* width: 90%; */
+    text-align: center;
+    padding: 5%;
+    background: rgba(127, 255, 212, 0.616);
+}
+
+section h2{
+    width: 100%;
+    font-size: 50px;
+    margin: 0;
+    font-family: "Lobster", sans-serif ;
+    font-weight: bold;
+    color: #180f4a;
+}
+
+.servicos{
+    display: inline-block;
+    margin-top: 5%;
+}
+
+.card{
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    margin: 1px;
+    border: 2px solid #FF2978;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.text-oculto{
+   display: none;
+}
+
+.card:hover{
+    background: #FF2978;
+    color: white;
+    padding: 40px;
+}
+
+.card:hover img{
+    display: none;
+}
+
+.card:hover .card-text{
+    display: none;
+}
+
+.card:hover .text-oculto{
+    display: block;
+}
+
+footer{
+    margin-top: 100px;
+    height: 300px;
+    background-image: linear-gradient(180deg, rgba(127, 255, 212, 0.616), rgb(73, 189, 123),rgb(1, 34, 1));
+    text-align: center;
+    border-top: 5px solid #180f4a;
+}
+
+
+.logo-rodape{
+    padding: 50px;
+    font-family: "Lobster", sans-serif;
+}
+
+.agencia{
+    font-family: "Lobster", sans-serif;
+    color: #180f4a;
+    font-size: 34px;
+}
+
+.direitos{
+    color: #180f4a;
+ 
+}
+
+.whats{
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+    
+}
